@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cursed Mirror — G0227</title>
+    <link rel="stylesheet" href="./styles/main.css" />
+  </head>
+  <body>
+    <main class="game-shell" aria-label="Cursed Mirror game">
+      <header class="game-header">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>CURSED MIRROR</span>
+        </div>
+        <div class="header-actions">
+          <button id="restartButton" class="text-button" type="button">R · Restart</button>
+          <button id="pauseButton" class="text-button" type="button">P · Pause</button>
+        </div>
+      </header>
+
+      <section class="canvas-frame">
+        <canvas id="gameCanvas" width="960" height="640">
+          Your browser does not support HTML5 Canvas.
+        </canvas>
+        <div id="menuOverlay" class="menu-overlay">
+          <p class="eyebrow">G0227 // Mirror Trial</p>
+          <h1>Cursed Mirror</h1>
+          <p class="menu-copy">The corridor remembers every reflection.</p>
+          <button id="startButton" class="primary-button" type="button">Enter the Hall</button>
+          <p class="key-guide">Press <kbd>Enter</kbd> to begin</p>
+        </div>
+      </section>
+
+      <footer class="hud" aria-label="Game status">
+        <div class="hud-item">
+          <span class="hud-label">Level</span>
+          <strong id="levelValue">01</strong>
+        </div>
+        <div class="hud-item">
+          <span class="hud-label">Score</span>
+          <strong id="scoreValue">000000</strong>
+        </div>
+        <div class="hud-item">
+          <span class="hud-label">Time</span>
+          <strong id="timeValue">90</strong>
+        </div>
+        <div class="hud-item hud-resource">
+          <span class="hud-label">Mirror Charge</span>
+          <div class="charge-track" aria-hidden="true">
+            <div id="chargeFill" class="charge-fill"></div>
+          </div>
+          <strong id="chargeValue">100</strong>
+        </div>
+        <div class="hud-item">
+          <span class="hud-label">Entities</span>
+          <strong id="entityValue">0 / 2</strong>
+        </div>
+        <div class="hud-item">
+          <span class="hud-label">Switches</span>
+          <strong id="switchValue">0 / 0</strong>
+        </div>
+      </footer>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
